@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Dixa
+# 👋 Hi, I'm Dixa BTech CSE(AI/ML)
 
 ### AI/ML Engineer in Progress | Research Enthusiast | Open-Source Contributor
 
