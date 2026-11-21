@@ -1,5 +1,4 @@
 # 👋 Hi, I'm Dixa 
-3rd yr BTech CSE(AI/ML)
 
 ### AI/ML Engineer in Progress | Research Enthusiast | Open-Source Contributor
 
